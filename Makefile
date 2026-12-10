@@ -102,6 +102,10 @@ endif
 go-test: $(sagefile)
 	@$(sagefile) GoTest
 
+.PHONY: go-vuln-check
+go-vuln-check: $(sagefile)
+	@$(sagefile) GoVulnCheck
+
 .PHONY: protoc-gen-go
 protoc-gen-go: $(sagefile)
 	@$(sagefile) ProtocGenGo
